@@ -1,4 +1,4 @@
-# FishTank: Neural Network Fish Evolution Simulation
+# FishTank:  Neural Network Fish Evolution Simulation
 
 A real-time visual simulation of artificial fish evolving in a 2D environment. Fish navigate a grid world searching for food using simple neural network "brains" and can reproduce when they eat. The simulation supports both evolved intelligence (through mutation) and random breeding control experiments.
 
