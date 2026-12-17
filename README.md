@@ -34,8 +34,7 @@ fish_tank/
 │   └── display.py                       # Pygame rendering engine
 │
 └── world_snapshot*.json                 # Saved simulation states
-    ├── world_snapshot.json              # Current state (auto-saved)
-    ├── world_snapshot_trained.json      # Evolved population
+    ├── world_snapshot.json              # Current state (auto-saved and trained)
     ├── world_snapshot_random.json       # Control experiment data
     └── world_snapshot_first_purge.json  # Checkpoint/archive
 ```
